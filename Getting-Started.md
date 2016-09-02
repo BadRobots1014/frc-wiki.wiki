@@ -30,3 +30,9 @@ There are many different places to learn git, different ones work for different 
 
 *  [Git From the Bits Up](https://www.youtube.com/watch?v=MYP56QJpDr4)
 *  [Git Source Code Documentation](https://github.com/git/git/tree/master/Documentation)
+
+## Markdown
+
+Markdown is the language used to add structure to text files, and is being used to create this page.
+This is not needed to program the robot but it's useful and can be learned in five minutes.
+[This](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) is the most popular way to learn it.
