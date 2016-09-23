@@ -26,6 +26,8 @@ There are many different places to learn git, different ones work for different 
 *  [Codeacademy](https://www.codecademy.com/)
 *  [Pro Git](https://git-scm.com/book/en/v2) (book)
 
+[Cheat Sheet](https://services.github.com/kit/downloads/github-git-cheat-sheet.pdf)
+
 ### Advanced
 
 *  [Git From the Bits Up](https://www.youtube.com/watch?v=MYP56QJpDr4)
