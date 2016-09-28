@@ -3,6 +3,8 @@ These standarde were taken from the 2016 code.
 
 ## Java
 
+All source code files should be [UTF-8](https://en.m.wikipedia.org/wiki/UTF-8) encoded and use a single newline character for linebreaks (`'\n'` or `0x0a`).
+
 ### Naming
 
 Use normal Java naming standards:
@@ -77,3 +79,5 @@ Don't rewrite history or force push after merging into main repo.
 Submit merge requests early and often, large merges cause merge conflicts.
 
 Document your code.
+
+All text files should be UTF-8 encoded and use a single newline character for linebreaks (`'\n'` or `0x0a`).
