@@ -81,3 +81,9 @@ Submit merge requests early and often, large merges cause merge conflicts.
 Document your code.
 
 All text files should be UTF-8 encoded and use a single newline character for linebreaks (`'\n'` or `0x0a`).
+
+### gitignore
+
+Every project should have a `.gitignore` file.
+
+[Reference gitignore](https://github.com/dominikWin/frc-wiki/blob/master/res/.gitignore)
