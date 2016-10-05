@@ -1,0 +1,1 @@
+This is the link to put down sensor data (how they work and how accurate they are): https://docs.google.com/spreadsheets/d/17mxwnpCfrL-XAd5UzSdIUBE393btjhWysyg_MJ1lp8w/edit?usp=sharing
