@@ -18,6 +18,8 @@ Use normal Java naming standards:
 The opening brace should always be on the **next** line.
 
 Use a single tab for indentation.
+Each tab should have a width of 4 characters.
+To help with this you can show whitespace in Eclipse with `Window > Preferences > General > Editors > Text Editors > Show whitespace characters`.
 
 ```
 if(x.isX(), y)
